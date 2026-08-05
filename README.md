@@ -1,8 +1,10 @@
-# Julian
+# 3D/4D Vision and Neural Reconstruction
 
-PhD researcher in Computer Vision and Computer Graphics at the University of Bonn, with a focus on dynamic 3D/4D reconstruction, neural representations, Gaussian Splatting, and human avatar reconstruction.
+I am Julian Kaltheuner, a PhD researcher in Computer Vision and Computer Graphics at the University of Bonn, specializing in dynamic 3D/4D reconstruction, neural representations, Gaussian splatting, and human avatar reconstruction.
 
-Research is centered on efficient and robust methods for reconstructing geometry, appearance, and motion from real-world capture data, with applications in virtual humans, AR/VR, telepresence, and digital content creation.
+My research focuses on developing efficient and robust methods for reconstructing geometry, appearance, and motion from real-world capture data, with applications in virtual humans, AR/VR, telepresence, and digital content creation.
+
+
 
 ## Research Interests
 
