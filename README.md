@@ -45,6 +45,14 @@ A stable optimization-based approach for long-sequence dynamic geometry reconstr
 
 Static object reconstruction method combining geometry and appearance transfer for high-quality shape and texture recovery.
 
+## Research & Engineering Projects
+
+### [VCI Suite](https://github.com/JuKalt/vci-suite) — From Multi-View Capture to Human Avatars
+
+I built VCI Suite to process synchronized multi-view recordings and train human avatars. Its tools share a Python API for reading datasets and support segmentation, SMPL-X and MHR body fitting, and avatar training on local or remote GPUs.
+
+[Multiview Data](https://github.com/JuKalt/multiview-data) · [Capture Processing](https://github.com/JuKalt/capture-processing) · [Avatar Creation](https://github.com/JuKalt/avatar-creation) · [Device Jobs](https://github.com/JuKalt/device-jobs)
+
 ## Featured Topics
 
 `Computer Vision` · `Computer Graphics` · `3D Reconstruction` · `4D Reconstruction` · `Gaussian Splatting` · `Neural Fields` · `Human Avatars` · `PyTorch` · `Python` · `SMPL-X` · `MHR` · `Neural Rendering` · `Multi-view Geometry` · `Optimization` · `Deep Learning`
