@@ -24,8 +24,6 @@ My research focuses on developing efficient and robust methods for reconstructin
 
 Fast and temporally stable dynamic surface reconstruction from unstructured point clouds using neural preconditioned latent grids.
 
-[![Neu-PiG surface reconstructions of two people in motion, colored by surface normals](assets/neu-pig.gif)](https://www.youtube.com/watch?v=ShhQT_-AbFk)
-
 ### PiG-Avatar — Hierarchical Neural-Field-Guided Gaussian Avatars
 
 **arXiv preprint, 2026**
