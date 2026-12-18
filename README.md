@@ -24,6 +24,8 @@ My research focuses on developing efficient and robust methods for reconstructin
 
 Fast and temporally stable dynamic surface reconstruction from unstructured point clouds using neural preconditioned latent grids.
 
+[![Neu-PiG surface reconstructions of two people in motion, colored by surface normals](assets/neu-pig.gif)](https://www.youtube.com/watch?v=ShhQT_-AbFk)
+
 ### PiG-Avatar — Hierarchical Neural-Field-Guided Gaussian Avatars
 
 **arXiv preprint, 2026**
@@ -50,6 +52,8 @@ Static object reconstruction method combining geometry and appearance transfer f
 ### [VCI Suite](https://github.com/JuKalt/vci-suite) — From Multi-View Capture to Human Avatars
 
 I built VCI Suite to process synchronized multi-view recordings and train human avatars. Its tools share a Python API for reading datasets and support segmentation, SMPL-X and MHR body fitting, and avatar training on local or remote GPUs.
+
+[![The same movement shown in the RGB recording, body-part segmentation, and fitted SMPL-X model](assets/vci-suite.gif)](https://github.com/JuKalt/vci-suite)
 
 [Multiview Data](https://github.com/JuKalt/multiview-data) · [Capture Processing](https://github.com/JuKalt/capture-processing) · [Avatar Creation](https://github.com/JuKalt/avatar-creation) · [Device Jobs](https://github.com/JuKalt/device-jobs)
 
